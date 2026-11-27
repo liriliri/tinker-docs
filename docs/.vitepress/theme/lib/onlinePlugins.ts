@@ -76,6 +76,15 @@ export const onlinePlugins: OnlinePlugin[] = [
     category: 'dev',
   },
   {
+    id: 'bg-remover',
+    name: 'Background Remover',
+    nameZh: '抠图',
+    namePy: ['koutu', 'kt'],
+    description: 'Remove image backgrounds locally with AI',
+    descriptionZh: '使用 AI 在本地移除图片背景',
+    category: 'media',
+  },
+  {
     id: 'calculation-pad',
     name: 'Calculation Pad',
     nameZh: '计算稿纸',

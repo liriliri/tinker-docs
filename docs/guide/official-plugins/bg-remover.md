@@ -1,26 +1,29 @@
 # tinker-bg-remover
 
-A background removal plugin for [TINKER](https://github.com/liriliri/tinker), powered by [@imgly/background-removal-node](https://github.com/imgly/background-removal-js).
+A background removal plugin for [TINKER](https://github.com/liriliri/tinker), powered by [@imgly/background-removal](https://github.com/imgly/background-removal-js).
 
 ![Screenshot](https://raw.githubusercontent.com/liriliri/tinker-plugins/master/packages/tinker-bg-remover/screenshot.png)
 
 ## Features
 
-- **Local Processing** — No cloud dependency, all processing done locally
-- **Model Selection** — Choose between Small and Medium model sizes
-- **Drag & Drop** — Load images via drag & drop or file picker
-- **PNG Export** — Save transparent results as PNG
-- **i18n** — Supports English and Chinese
+- **Local processing** — the model runs on your machine, no image is uploaded
+- **Model selection** — choose between Small and Medium model sizes
+- **Drag & drop** — load images via drag & drop or file picker
+- **PNG export** — save transparent results as PNG
+- **Runs in TINKER and in the browser** — the same build works as a desktop plugin and as a web page
+- **i18n** — supports English and Chinese
 
 ## Installation
 
-Download and install [TINKER](https://tinker.liriliri.io/), then run:
+Play directly in [browser](https://tinker.liriliri.io/plugins/bg-remover), or install via [TINKER](https://tinker.liriliri.io/):
 
 ```bash
 npm i -g tinker-bg-remover
 ```
 
 ## Usage
+
+The segmentation model is not bundled with the plugin. It is fetched from the imgly CDN on first use (about 84 MB for Small, 167 MB for Medium), and the plugin shows download progress while it runs.
 
 1. Open an image via drag & drop or the folder button
 2. Select model size (Small or Medium)
