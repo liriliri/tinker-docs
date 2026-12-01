@@ -665,6 +665,10 @@ export const enSidebar = [
         link: '/guide/official-games/ball-maze',
       },
       {
+        text: 'Battle Tank',
+        link: '/guide/official-games/battle-tank',
+      },
+      {
         text: 'Checkers',
         link: '/guide/official-games/checkers',
       },
@@ -1463,6 +1467,10 @@ export const zhSidebar = [
       {
         text: '滚球迷宫',
         link: '/zh/guide/official-games/ball-maze',
+      },
+      {
+        text: '坦克大战',
+        link: '/zh/guide/official-games/battle-tank',
       },
       {
         text: '英式跳棋',
