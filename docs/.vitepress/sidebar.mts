@@ -136,6 +136,10 @@ export const enSidebar = [
         link: '/guide/built-in-plugins/float',
       },
       {
+        text: 'GIF Maker',
+        link: '/guide/built-in-plugins/gif-maker',
+      },
+      {
         text: 'Git',
         link: '/guide/built-in-plugins/git',
       },
@@ -162,6 +166,10 @@ export const enSidebar = [
       {
         text: 'HTTP Request',
         link: '/guide/built-in-plugins/http-request',
+      },
+      {
+        text: 'Icon Maker',
+        link: '/guide/built-in-plugins/icon-maker',
       },
       {
         text: 'Image Annotator',
@@ -940,6 +948,10 @@ export const zhSidebar = [
         link: '/zh/guide/built-in-plugins/float',
       },
       {
+        text: 'GIF 制作',
+        link: '/zh/guide/built-in-plugins/gif-maker',
+      },
+      {
         text: 'Git',
         link: '/zh/guide/built-in-plugins/git',
       },
@@ -966,6 +978,10 @@ export const zhSidebar = [
       {
         text: 'HTTP 请求',
         link: '/zh/guide/built-in-plugins/http-request',
+      },
+      {
+        text: '图标制作',
+        link: '/zh/guide/built-in-plugins/icon-maker',
       },
       {
         text: '图片标注',

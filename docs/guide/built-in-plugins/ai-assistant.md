@@ -4,8 +4,6 @@ An AI assistant plugin for [TINKER](https://github.com/liriliri/tinker) that com
 
 ![Screenshot](/ai_assistant.png)
 
-![Screenshot](/ai_assistant.png)
-
 ## Features
 
 - **Multi-provider support** — works with various AI providers and models

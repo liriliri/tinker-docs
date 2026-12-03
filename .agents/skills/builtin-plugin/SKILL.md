@@ -7,7 +7,7 @@ description: Add or update a built-in plugin documentation page from tinker/plug
 
 When the user asks to add or update a built-in plugin doc (e.g. "add built-in plugin xxx doc", "update xxx"), follow these steps.
 
-If the doc and sidebar already exist and the task is only web support, skip to step 5.
+If the doc and sidebar already exist and the task is only web support, skip to step 6.
 
 ## 1. Read plugin info
 
@@ -17,7 +17,25 @@ From `tinker/plugins/tinker-<name>/package.json`:
 - `scripts.build:web` — present means browser play is supported
 - Online launcher copy: `tinker.description` when set, otherwise root `description`; plus `tinker.locales.zh-CN.description` and `tinker.category`
 
-Built-in plugins usually have no README. Read `src/` for the UI. Layout is either flat or under `renderer/`:
+`README.md` is the doc source. Built-in plugins ship one with this structure:
+
+```md
+# tinker-<name>
+
+<one-sentence description linking to TINKER>
+
+![Screenshot](./screenshot.png)
+
+## Features
+
+- **Feature** — description
+
+## Usage
+
+1. step
+```
+
+Keep the README's headings as they are, including extra `###` subsections. Read `src/` only to verify details the README leaves out, or when a plugin has no README. Layout is either flat or under `renderer/`:
 
 - `src/components/` or `src/renderer/components/`
 - `src/store.ts` or `src/renderer/store.ts`
@@ -25,22 +43,27 @@ Built-in plugins usually have no README. Read `src/` for the UI. Layout is eithe
 - `src/preload/index.ts` when the plugin has one
 - `src/lib/` for non-UI logic
 
-## 2. Create or update English doc
+## 2. Copy the screenshot
 
-`docs/guide/built-in-plugins/<name>.md`:
+Copy `tinker/plugins/tinker-<name>/screenshot.png` to `docs/public/<name_with_underscores>.png` (hyphens become underscores, e.g. `audio_editor.png`). Keep the file byte-identical to the source.
+
+## 3. Create or update English doc
+
+`docs/guide/built-in-plugins/<name>.md`, mirroring the README:
 
 - Title: `# tinker-<name>`
 - One-sentence description linking to [TINKER](https://github.com/liriliri/tinker)
-- Screenshot: `![Screenshot](/<name_with_underscores>.png)` in `docs/public/` (hyphens become underscores, e.g. `audio_editor.png`)
-- Features (`**bold** —`) and numbered Usage
+- Screenshot: `![Screenshot](/<name_with_underscores>.png)`
+- Features (`**bold** —`) and numbered Usage, plus any extra `###` subsections
+- No install section — built-in plugins ship with the app
 
 Match existing pages under `docs/guide/built-in-plugins/`.
 
-## 3. Create or update Chinese doc
+## 4. Create or update Chinese doc
 
-`docs/zh/guide/built-in-plugins/<name>.md`, same structure in Chinese. Keep technical terms (Base64, TOTP, QR, SHA256, npm) untranslated. Screenshot alt text: `![截图]`.
+`docs/zh/guide/built-in-plugins/<name>.md`, same structure in Chinese. Keep technical terms (Base64, TOTP, QR, SHA256, npm) untranslated. Screenshot alt text: `![截图]`. Write app menu paths with their Chinese labels (e.g. `设置 → AI → 生图`).
 
-## 4. Update sidebar config (add only)
+## 5. Update sidebar config (add only)
 
 If the plugin is new, add to both sidebars in `docs/.vitepress/sidebar.mts` (`Built-in Plugins` / `内置插件`), sorted by plugin id. Use code-point order (`-` before letters):
 
@@ -54,7 +77,7 @@ If the plugin is new, add to both sidebars in `docs/.vitepress/sidebar.mts` (`Bu
 
 Example: `ai-assistant` → `anniversary` → `archive` → `audio-editor`, and `white-noise` before `whiteboard`.
 
-## 5. Online launcher (when supported)
+## 6. Online launcher (when supported)
 
 Only if `scripts.build:web` exists. Also do this alone when an existing plugin gains `build:web`.
 
@@ -79,5 +102,6 @@ Only if `scripts.build:web` exists. Also do this alone when an existing plugin g
 
 - File name is the plugin id without `tinker-` (`tinker-base64` → `base64.md`)
 - Sidebar / online `name` fields come from `package.json` as above
-- Docs come from source, not a README
+- Docs come from the plugin README, same as official plugins; `src/` is for verifying details
 - Screenshots use `/<underscores>.png`; launcher icons use `/icons/<hyphens>.png`
+- Built-in plugin screenshots live in `docs/public/`; official plugin screenshots use raw GitHub URLs

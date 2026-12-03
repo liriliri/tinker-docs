@@ -301,6 +301,15 @@ export const onlinePlugins: OnlinePlugin[] = [
     category: 'dev',
   },
   {
+    id: 'icon-maker',
+    name: 'Icon Maker',
+    nameZh: '图标制作',
+    namePy: ['tubiaozhizuo', 'tbzz'],
+    description: 'Create app icons with background, shape, and multi-size PNG export',
+    descriptionZh: '制作应用图标，支持背景、形状与多尺寸 PNG 导出',
+    category: 'media',
+  },
+  {
     id: 'image-annotator',
     name: 'Image Annotator',
     nameZh: '图片标注',
