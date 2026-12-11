@@ -2,7 +2,7 @@
 
 A polished 3D English draughts (checkers) game for [TINKER](https://github.com/liriliri/tinker), built with Three.js.
 
-![Screenshot](https://raw.githubusercontent.com/liriliri/tinker-games/master/packages/tinker-checkers/screenshot.png)
+![Screenshot](/screenshots/checkers.png)
 
 ## Highlights
 

@@ -2,7 +2,7 @@
 
 经典坦克大战 3D 复刻——守护老鹰基地，升级坦克，与电脑敌军对战。一款适用于 [TINKER](https://github.com/liriliri/tinker) 的街机对战游戏。
 
-![截图](https://raw.githubusercontent.com/liriliri/tinker-games/master/packages/tinker-battle-tank/screenshot.png)
+![截图](/screenshots/battle_tank.png)
 
 ## 特性
 

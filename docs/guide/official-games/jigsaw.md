@@ -2,7 +2,7 @@
 
 Drag the pieces together until the picture is whole again! A parade-style jigsaw puzzle for [TINKER](https://github.com/liriliri/tinker).
 
-![Screenshot](https://raw.githubusercontent.com/liriliri/tinker-games/master/packages/tinker-jigsaw/screenshot.png)
+![Screenshot](/screenshots/jigsaw.png)
 
 ## Highlights
 

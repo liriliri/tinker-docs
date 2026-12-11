@@ -2,7 +2,7 @@
 
 Drag layers to twist a 3D Rubik's Cube — scramble, time your solve, and chase a new best. A tactile cube puzzle for [TINKER](https://github.com/liriliri/tinker).
 
-![Screenshot](https://raw.githubusercontent.com/liriliri/tinker-games/master/packages/tinker-rubiks-cube/screenshot.png)
+![Screenshot](/screenshots/rubiks_cube.png)
 
 ## Highlights
 

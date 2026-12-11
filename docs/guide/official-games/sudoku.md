@@ -2,7 +2,7 @@
 
 Fill the grid so every row, column, and box contains 1–9! A classic logic puzzle for [TINKER](https://github.com/liriliri/tinker).
 
-![Screenshot](https://raw.githubusercontent.com/liriliri/tinker-games/master/packages/tinker-sudoku/screenshot.png)
+![Screenshot](/screenshots/sudoku.png)
 
 ## Highlights
 

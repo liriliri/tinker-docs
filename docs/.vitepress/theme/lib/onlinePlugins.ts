@@ -594,6 +594,16 @@ export const onlinePlugins: OnlinePlugin[] = [
     category: 'media',
   },
   {
+    id: 'tetris',
+    name: 'Tetris',
+    nameZh: '俄罗斯方块',
+    namePy: ['eluosifangkuai', 'elfk'],
+    description: 'Stack colorful blocks, clear lines, and battle a friend in local versus mode!',
+    descriptionZh: '堆方块消行，还能和朋友本地双人对战！',
+    category: 'entertainment',
+    kind: 'game',
+  },
+  {
     id: 'text-diff',
     name: 'Text Diff',
     nameZh: '文本对比',

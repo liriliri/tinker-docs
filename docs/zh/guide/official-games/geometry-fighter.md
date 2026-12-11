@@ -2,7 +2,7 @@
 
 在双摇杆几何射击中扛住越来越猛的敌潮。一款霓虹街机游戏，适用于 [TINKER](https://github.com/liriliri/tinker)。
 
-![截图](https://raw.githubusercontent.com/liriliri/tinker-games/master/packages/tinker-geometry-fighter/screenshot.png)
+![截图](/screenshots/geometry_fighter.png)
 
 ## 特性
 

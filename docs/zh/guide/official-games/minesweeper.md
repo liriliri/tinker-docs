@@ -2,7 +2,7 @@
 
 避开地雷，清空所有安全格子！一款 [TINKER](https://github.com/liriliri/tinker) 复古风益智游戏插件。
 
-![截图](https://raw.githubusercontent.com/liriliri/tinker-games/master/packages/tinker-minesweeper/screenshot.png)
+![截图](/screenshots/minesweeper.png)
 
 ## 特性
 

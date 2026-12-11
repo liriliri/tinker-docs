@@ -2,7 +2,7 @@
 
 拖拽转层玩 3D 魔方，打乱计时，挑战最佳成绩。一款适用于 [TINKER](https://github.com/liriliri/tinker) 的触感魔方益智游戏。
 
-![截图](https://raw.githubusercontent.com/liriliri/tinker-games/master/packages/tinker-rubiks-cube/screenshot.png)
+![截图](/screenshots/rubiks_cube.png)
 
 ## 亮点
 

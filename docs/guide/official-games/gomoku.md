@@ -2,7 +2,7 @@
 
 A polished 3D Gomoku game for [TINKER](https://github.com/liriliri/tinker), built with Three.js.
 
-![Screenshot](https://raw.githubusercontent.com/liriliri/tinker-games/master/packages/tinker-gomoku/screenshot.png)
+![Screenshot](/screenshots/gomoku.png)
 
 ## Highlights
 

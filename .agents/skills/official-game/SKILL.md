@@ -14,15 +14,19 @@ From `tinker-games/packages/tinker-<name>/`:
 - `package.json` — `tinker.name`, `tinker.locales.zh-CN.name` (fallback to `tinker.name`), `description`, `tinker.locales.zh-CN.description`, `tinker.category`
 - `README.md` — doc content
 
-## 2. Create or update English doc
+## 2. Copy the screenshot
 
-Create or update `docs/guide/official-games/<name>.md` with the README content copied verbatim.
+Copy `tinker-games/packages/tinker-<name>/screenshot.png` to `docs/public/screenshots/<name_with_underscores>.png` (hyphens become underscores, e.g. `ball_maze.png`). Keep the file byte-identical to the source.
 
-## 3. Create or update Chinese doc
+## 3. Create or update English doc
 
-Create or update `docs/zh/guide/official-games/<name>.md` with the README content translated to Chinese. Keep technical terms (e.g. npm) untranslated.
+Create or update `docs/guide/official-games/<name>.md` with the README content copied verbatim. Replace the README's raw GitHub screenshot link with the local copy: `![Screenshot](/screenshots/<name_with_underscores>.png)`.
 
-## 4. Update sidebar config (add only)
+## 4. Create or update Chinese doc
+
+Create or update `docs/zh/guide/official-games/<name>.md` with the README content translated to Chinese. Keep technical terms (e.g. npm) untranslated. Screenshot alt text: `![截图]`, same local path `/screenshots/<name_with_underscores>.png`.
+
+## 5. Update sidebar config (add only)
 
 If the plugin is new, add to both sidebars in `docs/.vitepress/sidebar.mts` (`Official Games` / `官方游戏`), sorted by plugin id:
 
@@ -34,11 +38,11 @@ If the plugin is new, add to both sidebars in `docs/.vitepress/sidebar.mts` (`Of
 { text: '<tinker.locales.zh-CN.name>', link: '/zh/guide/official-games/<name>' }
 ```
 
-## 5. Online launcher (always)
+## 6. Online launcher (always)
 
 All official games support browser play. Always:
 
-1. Copy `icon.png` → `docs/public/icons/<name>.png`
+1. Copy `icon.png` → `docs/public/icons/<name>.png` (keep hyphens; this is not the screenshot path)
 2. Upsert into `docs/.vitepress/theme/lib/onlinePlugins.ts` (`onlinePlugins`, sorted by `id`):
 
 ```ts
@@ -61,4 +65,4 @@ All official games support browser play. Always:
 - File name is the plugin id without `tinker-` prefix (`tinker-2048` → `2048.md`)
 - Sidebar / online `name` fields come from `package.json` as above
 - Sidebar items MUST be sorted by plugin id (e.g. 2048 → ball-maze → minesweeper)
-- Screenshots use the raw GitHub URL from the README
+- Screenshots live in `docs/public/screenshots/` as `<name_with_underscores>.png` and are referenced locally as `/screenshots/<name_with_underscores>.png`; launcher icons live in `docs/public/icons/<name>.png` and keep their hyphens

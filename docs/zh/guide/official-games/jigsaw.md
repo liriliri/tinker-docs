@@ -2,7 +2,7 @@
 
 把碎片拖回原位，拼出整张图！一款适用于 [TINKER](https://github.com/liriliri/tinker) 的游行式拼图游戏。
 
-![截图](https://raw.githubusercontent.com/liriliri/tinker-games/master/packages/tinker-jigsaw/screenshot.png)
+![截图](/screenshots/jigsaw.png)
 
 ## 特性
 

@@ -2,7 +2,7 @@
 
 Hold to charge, release to jump — land on the next platform! A 3D skill game for [TINKER](https://github.com/liriliri/tinker), inspired by the classic WeChat Jump Jump.
 
-![Screenshot](https://raw.githubusercontent.com/liriliri/tinker-games/master/packages/tinker-jump-jump/screenshot.png)
+![Screenshot](/screenshots/jump_jump.png)
 
 ## Highlights
 

@@ -20,7 +20,7 @@ const downloads = [
     key: 'mac',
     name: 'macOS Apple silicon',
     ext: '.dmg',
-    href: `https://release.liriliri.io/tinker/TINKER-${version}-mac-arm64.dmg `,
+    href: `https://release.liriliri.io/tinker/TINKER-${version}-mac-arm64.dmg`,
   },
   {
     key: 'mac_x64',

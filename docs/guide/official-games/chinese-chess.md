@@ -2,7 +2,7 @@
 
 A polished 3D Chinese chess game for [TINKER](https://github.com/liriliri/tinker), built with Three.js.
 
-![Screenshot](https://raw.githubusercontent.com/liriliri/tinker-games/master/packages/tinker-chinese-chess/screenshot.png)
+![Screenshot](/screenshots/chinese_chess.png)
 
 ## Highlights
 

@@ -2,7 +2,7 @@
 
 Roll the ball through procedurally generated mazes and find the exit! A 3D physics puzzle game for [TINKER](https://github.com/liriliri/tinker).
 
-![Screenshot](https://raw.githubusercontent.com/liriliri/tinker-games/master/packages/tinker-ball-maze/screenshot.png)
+![Screenshot](/screenshots/ball_maze.png)
 
 ## Highlights
 

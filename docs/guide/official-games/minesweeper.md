@@ -2,7 +2,7 @@
 
 Clear the minefield without detonating a bomb! A retro-style puzzle game for [TINKER](https://github.com/liriliri/tinker).
 
-![Screenshot](https://raw.githubusercontent.com/liriliri/tinker-games/master/packages/tinker-minesweeper/screenshot.png)
+![Screenshot](/screenshots/minesweeper.png)
 
 ## Highlights
 

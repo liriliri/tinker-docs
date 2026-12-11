@@ -2,7 +2,7 @@
 
 Build complete suits from King to Ace in this classic card game for [TINKER](https://github.com/liriliri/tinker).
 
-![Screenshot](https://raw.githubusercontent.com/liriliri/tinker-games/master/packages/tinker-spider-solitaire/screenshot.png)
+![Screenshot](/screenshots/spider_solitaire.png)
 
 ## Highlights
 

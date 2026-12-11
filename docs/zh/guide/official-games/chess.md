@@ -2,7 +2,7 @@
 
 一款精致的 3D 国际象棋游戏，基于 Three.js 构建，适用于 [TINKER](https://github.com/liriliri/tinker)。
 
-![截图](https://raw.githubusercontent.com/liriliri/tinker-games/master/packages/tinker-chess/screenshot.png)
+![截图](/screenshots/chess.png)
 
 ## 特性
 

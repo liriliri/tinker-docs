@@ -2,7 +2,7 @@
 
 在九宫格中填入 1–9，使每行、每列、每个宫格都不重复！一款经典的逻辑益智游戏，适用于 [TINKER](https://github.com/liriliri/tinker)。
 
-![Screenshot](https://raw.githubusercontent.com/liriliri/tinker-games/master/packages/tinker-sudoku/screenshot.png)
+![截图](/screenshots/sudoku.png)
 
 ## 亮点
 

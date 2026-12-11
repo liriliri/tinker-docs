@@ -2,7 +2,7 @@
 
 点击圆点围住小猫，别让它跑到边缘！一款为 [TINKER](https://github.com/liriliri/tinker) 设计的六边形网格益智游戏。
 
-![截图](https://raw.githubusercontent.com/liriliri/tinker-games/master/packages/tinker-trap-the-cat/screenshot.png)
+![截图](/screenshots/trap_the_cat.png)
 
 ## 亮点
 

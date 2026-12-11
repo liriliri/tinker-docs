@@ -2,7 +2,7 @@
 
 长按蓄力，松手起跳，落上下一个台子！一款适用于 [TINKER](https://github.com/liriliri/tinker) 的 3D 技巧游戏，灵感来自经典微信跳一跳。
 
-![截图](https://raw.githubusercontent.com/liriliri/tinker-games/master/packages/tinker-jump-jump/screenshot.png)
+![截图](/screenshots/jump_jump.png)
 
 ## 特性
 

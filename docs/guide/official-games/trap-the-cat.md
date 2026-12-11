@@ -2,7 +2,7 @@
 
 Click dots to trap the cat before it escapes! A hex-grid puzzle game for [TINKER](https://github.com/liriliri/tinker).
 
-![Screenshot](https://raw.githubusercontent.com/liriliri/tinker-games/master/packages/tinker-trap-the-cat/screenshot.png)
+![Screenshot](/screenshots/trap_the_cat.png)
 
 ## Highlights
 

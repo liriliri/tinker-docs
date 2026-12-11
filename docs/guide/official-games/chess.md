@@ -2,7 +2,7 @@
 
 A polished 3D international chess game for [TINKER](https://github.com/liriliri/tinker), built with Three.js.
 
-![Screenshot](https://raw.githubusercontent.com/liriliri/tinker-games/master/packages/tinker-chess/screenshot.png)
+![Screenshot](/screenshots/chess.png)
 
 ## Highlights
 

@@ -2,7 +2,7 @@
 
 Classic Battle City rebuilt in 3D — defend the eagle, upgrade your tank, outplay the AI. An arcade combat game for [TINKER](https://github.com/liriliri/tinker).
 
-![Screenshot](https://raw.githubusercontent.com/liriliri/tinker-games/master/packages/tinker-battle-tank/screenshot.png)
+![Screenshot](/screenshots/battle_tank.png)
 
 ## Highlights
 

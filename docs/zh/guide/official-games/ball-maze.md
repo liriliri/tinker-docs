@@ -2,7 +2,7 @@
 
 滚动小球穿越程序生成的迷宫，找到出口！一款适用于 [TINKER](https://github.com/liriliri/tinker) 的 3D 物理益智游戏。
 
-![截图](https://raw.githubusercontent.com/liriliri/tinker-games/master/packages/tinker-ball-maze/screenshot.png)
+![截图](/screenshots/ball_maze.png)
 
 ## 亮点
 

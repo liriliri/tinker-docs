@@ -2,7 +2,7 @@
 
 Survive escalating swarms in a twin-stick geometry shooter. A neon arcade game for [TINKER](https://github.com/liriliri/tinker).
 
-![Screenshot](https://raw.githubusercontent.com/liriliri/tinker-games/master/packages/tinker-geometry-fighter/screenshot.png)
+![Screenshot](/screenshots/geometry_fighter.png)
 
 ## Highlights
 

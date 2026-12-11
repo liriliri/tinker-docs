@@ -725,6 +725,10 @@ export const enSidebar = [
         link: '/guide/official-games/sudoku',
       },
       {
+        text: 'Tetris',
+        link: '/guide/official-games/tetris',
+      },
+      {
         text: 'Trap the Cat',
         link: '/guide/official-games/trap-the-cat',
       },
@@ -1535,6 +1539,10 @@ export const zhSidebar = [
       {
         text: '数独',
         link: '/zh/guide/official-games/sudoku',
+      },
+      {
+        text: '俄罗斯方块',
+        link: '/zh/guide/official-games/tetris',
       },
       {
         text: '圈小猫',

@@ -2,7 +2,7 @@
 
 经典纸牌游戏，凑齐 K 到 A 的同花顺即可获胜。适用于 [TINKER](https://github.com/liriliri/tinker)。
 
-![Screenshot](https://raw.githubusercontent.com/liriliri/tinker-games/master/packages/tinker-spider-solitaire/screenshot.png)
+![截图](/screenshots/spider_solitaire.png)
 
 ## 亮点
 
