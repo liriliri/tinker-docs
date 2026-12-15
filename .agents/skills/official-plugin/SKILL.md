@@ -14,15 +14,19 @@ From `tinker-plugins/packages/tinker-<name>/`:
 - `package.json` — `tinker.name`, `tinker.locales.zh-CN.name` (fallback to `tinker.name`)
 - `README.md` — doc content; also check for a browser play link
 
-## 2. Create or update English doc
+## 2. Copy the screenshot
 
-Create or update `docs/guide/official-plugins/<name>.md` based on the README. Adjust the install section to link TINKER and use a code block for the npm command.
+Copy `tinker-plugins/packages/tinker-<name>/screenshot.png` to `docs/public/screenshots/<name_with_underscores>.png` (hyphens become underscores, e.g. `bg-remover` → `bg_remover.png`). Keep the file byte-identical to the source.
 
-## 3. Create or update Chinese doc
+## 3. Create or update English doc
 
-Create or update `docs/zh/guide/official-plugins/<name>.md` translated to Chinese. Keep technical terms (e.g. Chrome DevTools, WHOIS, npm) untranslated.
+Create or update `docs/guide/official-plugins/<name>.md` based on the README. Adjust the install section to link TINKER and use a code block for the npm command. Replace the README's raw GitHub screenshot link with the local copy: `![Screenshot](/screenshots/<name_with_underscores>.png)`.
 
-## 4. Update sidebar config (add only)
+## 4. Create or update Chinese doc
+
+Create or update `docs/zh/guide/official-plugins/<name>.md` translated to Chinese. Keep technical terms (e.g. Chrome DevTools, WHOIS, npm) untranslated. Screenshot alt text: `![截图]`, same local path `/screenshots/<name_with_underscores>.png`.
+
+## 5. Update sidebar config (add only)
 
 If the plugin is new, add to both sidebars in `docs/.vitepress/sidebar.mts` (`Official Plugins` / `官方插件`), sorted by plugin id:
 
@@ -34,7 +38,7 @@ If the plugin is new, add to both sidebars in `docs/.vitepress/sidebar.mts` (`Of
 { text: '<tinker.locales.zh-CN.name>', link: '/zh/guide/official-plugins/<name>' }
 ```
 
-## 5. Online launcher (when supported)
+## 6. Online launcher (when supported)
 
 Only if the README has a browser play link (e.g. `https://tinker.liriliri.io/plugins/<name>`):
 
@@ -59,4 +63,4 @@ Only if the README has a browser play link (e.g. `https://tinker.liriliri.io/plu
 
 - File name is the plugin id without `tinker-` prefix (`tinker-whois` → `whois.md`)
 - Sidebar / online `name` fields come from `package.json` as above
-- Screenshots use the raw GitHub URL from the README
+- Screenshots live in `docs/public/screenshots/` as `<name_with_underscores>.png` and are referenced locally as `/screenshots/<name_with_underscores>.png`; launcher icons live in `docs/public/icons/<name>.png` and keep their hyphens

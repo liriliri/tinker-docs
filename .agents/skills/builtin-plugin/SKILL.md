@@ -104,4 +104,4 @@ Only if `scripts.build:web` exists. Also do this alone when an existing plugin g
 - Sidebar / online `name` fields come from `package.json` as above
 - Docs come from the plugin README, same as official plugins; `src/` is for verifying details
 - Screenshots use `/<underscores>.png`; launcher icons use `/icons/<hyphens>.png`
-- Built-in plugin screenshots live in `docs/public/`; official plugin screenshots use raw GitHub URLs
+- Built-in plugin screenshots live in `docs/public/`; official plugin screenshots live in `docs/public/screenshots/`

@@ -91,7 +91,7 @@ export const onlinePlugins: OnlinePlugin[] = [
     nameZh: '抠图',
     namePy: ['koutu', 'kt'],
     description: 'Remove image backgrounds locally with AI',
-    descriptionZh: '使用 AI 在本地移除图片背景',
+    descriptionZh: '使用 AI 或绿幕抠图在本地移除图片背景',
     category: 'media',
   },
   {
